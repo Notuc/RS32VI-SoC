@@ -1,4 +1,4 @@
-# RS32VI-SoC
+# R32VI-SoC
 
 A 5-stage pipelined RISC-V (RV32I + Zicsr) CPU and SoC in SystemVerilog, running
 on an Alchitry Au v2 (Artix-7 XC7A35T) with the Alchitry Io shield.
